@@ -1,0 +1,89 @@
+name: muzica
+description: "Muzica - A beautiful local music & video player."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Audio playback
+  just_audio: ^0.9.40
+  just_audio_background: ^0.0.1-beta.11
+  audio_service: ^0.18.15
+
+  # Media library scanning
+  on_audio_query: ^2.9.0
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+  # State management
+  flutter_riverpod: ^2.5.1
+
+  # Local persistence
+  hive_flutter: ^1.1.0
+  hive: ^2.2.3
+
+  # Dynamic color from album art
+  palette_generator: ^0.3.3+3
+
+  # Animations & UI
+  animations: ^2.0.11
+  flutter_slidable: ^3.1.0
+  marquee: ^2.2.3
+  lottie: ^3.1.2
+
+  # Video
+  video_player: ^2.9.2
+
+  # File & path utilities
+  path_provider: ^2.1.4
+  path: ^1.9.0
+
+  # Fonts
+  google_fonts: ^6.2.1
+
+  # Misc utilities
+  rxdart: ^0.27.7
+  share_plus: ^9.0.0
+  intl: ^0.19.0
+  uuid: ^4.4.0
+  equatable: ^2.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.9
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#7C3AED"
+  adaptive_icon_foreground: "assets/icon/app_icon_foreground.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icon/
+    - assets/images/
+    - assets/lottie/
+
+  # fonts:
+  #   Download Nunito from fonts.google.com and place in assets/fonts/
+  #   - family: Nunito
+  #     fonts:
+  #       - asset: assets/fonts/Nunito-Regular.ttf
+  #       - asset: assets/fonts/Nunito-Bold.ttf
+  #         weight: 700
